@@ -1,0 +1,18 @@
+lab,overall_score_pct,accuracy_pct,attempts,session_minutes
+Cloud Service Models,75,10,31,137
+Service Availability Concepts,100,100,2,16
+Introduction to Cloud Networking Concepts,100,40,15,102
+Cloud Storage Concepts,100,80,5,53
+Introduction to Virtualization,100,29,7,33
+Cloud Database Concepts,100,30,20,84
+Cloud Deployment Models,100,33,12,41
+Code-based Cloud Deployment and Configuration,100,100,2,24
+Provisioning Cloud Resources,100,20,20,97
+Configuring Logging in the Cloud,100,100,2,41
+Implementing Cloud Security Controls,100,80,5,111
+Implementing Cloud Backup Solutions,100,29,7,29
+Cloud Vulnerability Management,100,100,2,39
+Cloud Resource Access Management,0,0,0,0
+Cloud Security Best Practices,100,80,5,29
+Cloud Security Monitoring Techniques,100,100,2,38
+Cloud DevOps Fundamentals,100,67,3,31

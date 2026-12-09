@@ -1,0 +1,6 @@
+control,expected,purpose,validation_status
+public_access,false,Restrict public exposure,Not tested in live environment
+mfa,true,Require strong authentication,Not tested in live environment
+encryption,true,Protect stored data,Not tested in live environment
+logging,true,Enable audit visibility,Not tested in live environment
+backup,true,Support recovery,Not tested in live environment
